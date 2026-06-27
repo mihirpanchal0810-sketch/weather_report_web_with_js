@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, #60a5fa, #0f172a 70%);
+    color: white;
+    padding: 32px 16px;
+}
+
+.app {
+    width: min(100%, 460px);
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.hero p {
+    color: rgba(255,255,255,0.82);
+    font-size: 1rem;
+}
+
+.weatherForm {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding: 18px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.18);
+    backdrop-filter: blur(16px);
+    box-shadow: inset 0 1px 2px rgba(255,255,255,0.12);
+}
+
+.cityInput {
+    flex: 1;
+    padding: 14px 18px;
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 18px;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.14);
+    color: white;
+    outline: none;
+    box-shadow: inset 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.cityInput::placeholder {
+    color: rgba(255,255,255,0.75);
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    background: #06b6d4;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(6,182,212,0.5);
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #0891b2;
+}
+
+.card {
+    width: 350px;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.cityDisplay {
+    font-size: 2.3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.tempDisplay {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.humidityDisplay,
+.descDisplay {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.weatherEmoji {
+    font-size: 5rem;
+    margin: 20px 0;
+}
+
+.errorDisplay {
+    margin-top: 15px;
+    color: #ff4d4d;
+    font-weight: bold;
+}

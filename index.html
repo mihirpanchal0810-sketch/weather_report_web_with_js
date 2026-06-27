@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app">
+        <header class="hero">
+            <h1>Weather Now</h1>
+            <p>Search any city and get live weather details instantly.</p>
+        </header>
+
+        <form class="weatherForm">
+            <input type="text" class="cityInput" placeholder="Enter city name" aria-label="City name">
+            <button type="submit">Search</button>
+        </form>
+
+    <div class="card">
+        <h1 class="cityDisplay">Miami</h1>
+        <p class="tempDisplay">Temperature: 32°C</p>
+        <p class="humidityDisplay">Humidity: 75%</p>
+        <p class="descDisplay">Clear Skies</p>
+        <p class="weatherEmoji">☀️</p>
+        <p class="errorDisplay">Please enter a city</p>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
